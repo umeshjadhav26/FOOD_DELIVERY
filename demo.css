@@ -1,0 +1,70 @@
+@import url("https://fonts.cdnfonts.com/css/sf-pro-display");
+
+/* Universal selector */
+* {
+  background-color: black;
+  color: white;
+  font-family: "SF Pro Display", sans-serif;
+}
+
+/* Element selectors */
+h1 {
+  color: rgb(222, 66, 92);
+}
+
+h2 {
+  color: yellow;
+}
+
+h3{
+    color: orange;
+}
+
+/* class selectors */
+.navbar {
+  background-color: aqua;
+}
+
+.listitems {
+  list-style: none;
+}
+
+.navitems {
+  text-decoration: none;
+  color: blue;
+}
+
+.btn {
+  background-image: linear-gradient(
+    to right top,
+    #cb1e80,
+    #da3251,
+    #d15925,
+    #b67b00,
+    #8f9600,
+    #83a50a,
+    #71b51f,
+    #53c437,
+    #73d033,
+    #91dc2f,
+    #afe82b,
+    #cdf329
+  );
+  color: white;
+  border: none;
+  border-radius: 7px;
+  padding: 10px 10px;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.linkedinlogo{
+    height: 32px;
+    width: 32px;
+}
+
+/* Group selector */
+.heading,
+.sectiontitle{
+    text-shadow: 1px 1px 5px rgb(205, 11, 11);
+}
